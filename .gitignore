@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# === UAS ML: Jangan upload dataset & environment ke GitHub ===
+data/
+*.parquet
+*.zip
+.venv/
+.venv_clean/
+code/experiment_logs/
