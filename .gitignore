@@ -229,3 +229,4 @@ data/
 .venv/
 .venv_clean/
 code/experiment_logs/
+code/task2_retail/artifacts/
